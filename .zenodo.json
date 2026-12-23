@@ -1,0 +1,20 @@
+{
+  "title": "Validation Data for a Dynamic Statistical Damage Constitutive Model for Rocks under Thermal and Confining-Pressure Conditions",
+  "description": "This dataset contains experimental data digitized from previously published studies, model predictions, and statistical evaluations for sandstone and Beishan granite. The data support the validation of a Weibull-based triaxial dynamic statistical damage constitutive model for quasi-brittle rock materials under different temperatures, confining pressures, and strain rates. The Excel workbook contains five tables covering experimental conditions, elastic moduli, peak stresses, peak strains, and quantitative assessments of model accuracy.",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Rock mechanics",
+    "Dynamic constitutive model",
+    "Statistical damage",
+    "Weibull distribution",
+    "Confining pressure",
+    "Temperature",
+    "Strain rate",
+    "Sandstone",
+    "Beishan granite",
+    "Model validation"
+  ]
+}
